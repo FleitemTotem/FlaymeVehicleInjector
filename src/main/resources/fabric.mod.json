@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "flayme_vehicle_injector",
+  "version": "0.1.0",
+  "name": "Flayme Vehicle Injector",
+  "description": "A modular vehicle importing and physics framework.",
+  "authors": [
+    "Flayme"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.flayme.injector.FlaymeVehicleInjector"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
